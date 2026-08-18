@@ -98,15 +98,20 @@ header {
 
 footer {
     background-color: var(--cor-principal);
-    border-top: 3px solid var(--cor-secundaria);
+    border-top: 3px solid var(--cor-branca);
     color: var(--cor-branca);
     display: flex;
-    flex-direction: row;
     align-items: center;
-    justify-content: space-between;
-    height: 100px;
-    gap: 32px;
-    margin: auto;
-    /* tetste */
+    justify-content: space-around;
+    padding: 10px 0;
+    height: 69px;
+    margin-top: 60px;
+    font-family: var(--fonte-secundaria);
+}
 
+.rodape {
+
+    display: flex;
+    font-size: 20px;
+    
 }
