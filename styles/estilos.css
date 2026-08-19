@@ -6,8 +6,10 @@
     --cor-secundaria: #ff934f;
     --cor-preta: #000000;
     --cor-branca: #FFFFFF;
+    --cor-cinza: #777777;
 
     --cor-secundaria-transparente: rgba(255, 147, 79, 0.5);
+    --cor-da-sombra: rgb(0, 0, 0, 0.5);
 
     --fonte-principal: 'Aclonica', sans-serif;
     --fonte-secundaria: 'Lato', sans-serif;
@@ -86,32 +88,118 @@ header {
 
 }
 
-.teste {
-    background-color: var(--cor-branca);
-    border-radius: 18px;
+.conteudo-principal {
     width: 1000px;
     height: 1498px;
-    margin-left: auto;
-    margin-right: auto;
+    background-color: var(--cor-branca);
+    margin: auto;
+    border-radius: 18px;
     margin-top: -63px;
+    padding: 32px;
 }
 
 footer {
-    background-color: var(--cor-principal);
-    border-top: 3px solid var(--cor-branca);
-    color: var(--cor-branca);
     display: flex;
     align-items: center;
     justify-content: space-around;
     padding: 10px 0;
     height: 69px;
     margin-top: 60px;
-    font-family: var(--fonte-secundaria);
+    background-color: var(--cor-principal);
+    border-top: 3px solid var(--cor-branca);
+    color: var(--cor-branca);
 }
 
 .rodape {
 
     display: flex;
+    font-family: var(--fonte-secundaria);
+    font-weight: 400;
     font-size: 20px;
-    
+    line-height: 32px;
+
 }
+
+.rodape__link {
+    color: var(--cor-branca);
+    text-decoration: none;
+}
+
+.conteudo-principal__titulo-superior {
+    color: var(--cor-secundaria);
+    font-family: var(--fonte-principal);
+    font-size: 48px;
+    font-weight: 400;
+    margin-bottom: 16px;
+
+}
+
+.conteudo-principal__titulo-inferior {
+    color: var(--cor-secundaria);
+    font-family: var(--fonte-principal);
+    font-size: 48px;
+    font-weight: 400;
+    margin-top: 16px;
+    margin-bottom: 32px;
+
+}
+
+.conteudo-principal__subtitulo {
+    color: var(--cor-principal);
+    font-family: var(--fonte-principal);
+    font-size: 32px;
+    font-weight: 400;
+    margin-top: 20px;
+    margin-bottom: 16px;
+
+}
+
+.conteudo-principal__lista-titulo {
+    font-size: 20px;
+    font-family: var(--fonte-principal);
+    color: var(--cor-principal);
+    font-weight: 400;
+    margin: 20px 0 16px 0;
+
+}
+
+.botao{
+    width: 196px;
+    height: 54px;
+    background-color: var(--cor-principal);
+    color: var(--cor-branca);
+    font-family: var(--fonte-secundaria);
+    text-decoration: none;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.conteudo-principal__produto {
+    display: flex;
+    flex-direction: row;
+    gap: 35px;
+    margin-bottom: 52px;
+}
+
+.conteudo-principal__imagem {
+    width: 400px;
+    height: 377px;
+    border-radius: 32px;
+    box-shadow: 4px 4px 4px var(--cor-da-sombra);
+}
+
+.conteudo-principal__descricao {
+    font-family: var(--fonte-secundaria);
+    color: var(--cor-cinza);
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.botao:hover{ /* Muda a cor do botão ao passar o Mouse */
+    background-color: var(--cor-secundaria); 
+    color: var(--cor-principal);
+}
+
