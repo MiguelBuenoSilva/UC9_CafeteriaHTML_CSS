@@ -1,26 +1,33 @@
+/* Importa as fontes Aclonica e Lato do Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Aclonica&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
 
-
+/* Variáveis globais do projeto */
 :root {
+    /* Cores principais */
     --cor-principal: #3C2415;
     --cor-secundaria: #ff934f;
     --cor-preta: #000000;
     --cor-branca: #FFFFFF;
     --cor-cinza: #777777;
+    --cor-cinza-card: #C1C1C1;
 
+    /* Cores com transparência e sombra */
     --cor-secundaria-transparente: rgba(255, 147, 79, 0.5);
     --cor-da-sombra: rgb(0, 0, 0, 0.5);
 
+    /* Fontes utilizadas no site */
     --fonte-principal: 'Aclonica', sans-serif;
     --fonte-secundaria: 'Lato', sans-serif;
 }
 
+/* Área principal da página */
 .principal {
     width: 100%;
-    height: 100%;
     background-color: var(--cor-secundaria);
+   
 }
 
+/* Cabeçalho */
 header {
     display: flex;
     background-color: var(--cor-principal);
@@ -28,6 +35,7 @@ header {
     border-bottom: 3px solid var(--cor-secundaria);
 }
 
+/* Container da navegação */
 .nav-superior {
     width: 1000px;
     display: flex;
@@ -36,6 +44,7 @@ header {
     margin: auto;
 }
 
+/* Menu superior */
 .menu-superior {
     display: flex;
     align-items: center;
@@ -44,50 +53,59 @@ header {
     font-family: var(--fonte-principal);
 }
 
+/* Links do menu */
 .menu-superior__link {
     color: var(--cor-branca);
     text-decoration: none;
 }
 
+/* Efeito ao passar o mouse nos links */
 .menu-superior__link:hover {
     color: var(--cor-secundaria);
     font-size: 17px;
 }
 
+/* Banner principal */
 .banner {
     display: flex;
     justify-content: center;
+    /* Centraliza horizontalmente */
     align-items: center;
+    /* Centraliza verticalmente */
     width: 100%;
     height: 335px;
     background-image: url('../assets/banner-cafe.png');
-    /* background-repeat: ; */
     background-size: cover;
+    /* Faz a imagem ocupar todo o espaço */
 }
 
+/* Card exibido sobre o banner */
 .banner__card {
     background-color: var(--cor-secundaria-transparente);
     width: 600px;
     height: 160px;
     border-radius: 8px;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+
     color: var(--cor-branca);
     font-family: var(--fonte-principal);
 }
 
+/* Subtítulo do banner */
 .banner__card h2 {
     font-size: 24px;
-
 }
 
+/* Título principal do banner */
 .banner__card h1 {
     font-size: 48px;
-
 }
 
+/* Conteúdo principal da página */
 .conteudo-principal {
     width: 1000px;
     height: 1498px;
@@ -95,9 +113,12 @@ header {
     margin: auto;
     border-radius: 18px;
     margin-top: -63px;
+    /* Faz o card subir sobre o banner */
     padding: 32px;
+    box-sizing: border-box;
 }
 
+/* Rodapé */
 footer {
     display: flex;
     align-items: center;
@@ -110,30 +131,31 @@ footer {
     color: var(--cor-branca);
 }
 
+/* Texto do rodapé */
 .rodape {
-
     display: flex;
     font-family: var(--fonte-secundaria);
     font-weight: 400;
     font-size: 20px;
     line-height: 32px;
-
 }
 
+/* Links do rodapé */
 .rodape__link {
     color: var(--cor-branca);
     text-decoration: none;
 }
 
+/* Título superior da seção */
 .conteudo-principal__titulo-superior {
     color: var(--cor-secundaria);
     font-family: var(--fonte-principal);
     font-size: 48px;
     font-weight: 400;
     margin-bottom: 16px;
-
 }
 
+/* Título inferior da seção */
 .conteudo-principal__titulo-inferior {
     color: var(--cor-secundaria);
     font-family: var(--fonte-principal);
@@ -141,9 +163,9 @@ footer {
     font-weight: 400;
     margin-top: 16px;
     margin-bottom: 32px;
-
 }
 
+/* Subtítulos */
 .conteudo-principal__subtitulo {
     color: var(--cor-principal);
     font-family: var(--fonte-principal);
@@ -151,19 +173,19 @@ footer {
     font-weight: 400;
     margin-top: 20px;
     margin-bottom: 16px;
-
 }
 
+/* Título das listas */
 .conteudo-principal__lista-titulo {
     font-size: 20px;
     font-family: var(--fonte-principal);
     color: var(--cor-principal);
     font-weight: 400;
     margin: 20px 0 16px 0;
-
 }
 
-.botao{
+/* Botão padrão do site */
+.botao {
     width: 196px;
     height: 54px;
     background-color: var(--cor-principal);
@@ -172,11 +194,19 @@ footer {
     text-decoration: none;
     border-radius: 8px;
     display: flex;
+    /* Centraliza texto horizontalmente */
     justify-content: center;
+    /* Centraliza texto verticalmente */
     align-items: center;
-    margin-top: 12px;
 }
 
+/* Efeito ao passar o mouse no botão */
+.botao:hover {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-principal);
+}
+
+/* Container de cada produto */
 .conteudo-principal__produto {
     display: flex;
     flex-direction: row;
@@ -184,13 +214,16 @@ footer {
     margin-bottom: 52px;
 }
 
+/* Imagem dos produtos */
 .conteudo-principal__imagem {
     width: 400px;
     height: 377px;
     border-radius: 32px;
     box-shadow: 4px 4px 4px var(--cor-da-sombra);
+    object-fit: cover;
 }
 
+/* Texto descritivo dos produtos */
 .conteudo-principal__descricao {
     font-family: var(--fonte-secundaria);
     color: var(--cor-cinza);
@@ -198,8 +231,74 @@ footer {
     line-height: 1.3;
 }
 
-.botao:hover{ /* Muda a cor do botão ao passar o Mouse */
-    background-color: var(--cor-secundaria); 
-    color: var(--cor-principal);
+/* Área de feedback/depoimentos */
+.conteudo-principal__depoimentos {
+    font-family: var(--fonte-secundaria);
+    color: var(--cor-cinza);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: center;
 }
 
+/* Lista de informações */
+.conteudo-principal__lista-itens {
+    font-family: var(--fonte-secundaria);
+    font-size: 20px;
+    line-height: 1.5;
+    list-style: disc;
+    list-style-position: inside;
+    margin-left: 12px;
+    margin-bottom: 24px;
+}
+
+/* Container das informações do produto */
+.conteudo-principal__info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-avaliacao {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--cor-cinza-card);
+    border-radius: 16px;
+    width: 301px;
+    height: 328px;
+    padding: 25px;
+    box-sizing: border-box;
+
+}
+
+
+.card-avaliacao__perfil {
+    width: 83px;
+    height: 83px;
+    border-radius: 50%;
+    border: 3px solid var(--cor-branca);
+    object-fit: cover;
+
+}
+
+
+
+.card-avaliacao__comentario {
+    font-family: var(--fonte-secundaria);
+    color: var(--cor-preta);
+    font-size: 16px;
+
+}
+
+cite {
+    color: var(--cor-secundaria);
+    font-family: var(--fonte-secundaria);
+}
+.conteudo-principal__comentarios{
+    display: flex;
+    justify-content: space-between;
+    margin: 32px 0 0 ;
+    
+}
