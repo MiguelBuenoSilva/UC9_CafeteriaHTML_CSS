@@ -9,7 +9,8 @@
     --cor-preta: #000000;
     --cor-branca: #FFFFFF;
     --cor-cinza: #777777;
-    --cor-cinza-card: #C1C1C1;
+    --cor-cinza-card: #c1c1c1;
+    --cor-marrom: #7e4803;
 
     /* Cores com transparência e sombra */
     --cor-secundaria-transparente: rgba(255, 147, 79, 0.5);
@@ -24,7 +25,7 @@
 .principal {
     width: 100%;
     background-color: var(--cor-secundaria);
-   
+
 }
 
 /* Cabeçalho */
@@ -119,25 +120,29 @@ header {
 }
 
 /* Rodapé */
-footer {
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-    padding: 10px 0;
-    height: 69px;
-    margin-top: 60px;
+.rodape {
+    height: 100px;
     background-color: var(--cor-principal);
     border-top: 3px solid var(--cor-branca);
-    color: var(--cor-branca);
+    margin-top: 60px;
+
 }
 
 /* Texto do rodapé */
-.rodape {
+.rodape__conteudo {
     display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 1000px;
+    height: 100%;
+    margin: auto;
+}
+
+.rodape__conteudo h2 {
     font-family: var(--fonte-secundaria);
-    font-weight: 400;
+    color: var(--cor-branca);
     font-size: 20px;
-    line-height: 32px;
 }
 
 /* Links do rodapé */
@@ -293,12 +298,13 @@ footer {
 }
 
 cite {
-    color: var(--cor-secundaria);
+    color: var(--cor-marrom);
     font-family: var(--fonte-secundaria);
 }
-.conteudo-principal__comentarios{
+
+.conteudo-principal__comentarios {
     display: flex;
     justify-content: space-between;
-    margin: 32px 0 0 ;
-    
+    margin: 32px 0 0;
+
 }
