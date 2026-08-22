@@ -180,6 +180,11 @@ header {
     margin-bottom: 16px;
 }
 
+.conteudo-principal__subtitulo_galeria {
+    font-family: var(--fonte-principal);
+    font-size: 20px;
+}
+
 /* Título das listas */
 .conteudo-principal__lista-titulo {
     font-size: 20px;
@@ -307,4 +312,21 @@ cite {
     justify-content: space-between;
     margin: 32px 0 0;
 
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 8px;
+    margin-top: 32px;
+
+
+}
+
+.galeria__foto {
+    width: 100%;
+    height: 215px;
+    border-radius: 6px;
+    box-shadow: 4px 4px 4px var(--cor-cinza);
 }
